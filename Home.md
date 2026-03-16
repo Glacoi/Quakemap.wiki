@@ -1,1 +1,1 @@
-Welcome to the Quakemap wiki!
+Welcome to the Shorebreak wiki!
